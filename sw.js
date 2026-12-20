@@ -3,7 +3,7 @@
 // Os dados (Firestore) continuam sempre buscados da rede — nunca ficam
 // desatualizados por causa do cache.
 
-const CACHE_NOME = 'areeiro-pial-v1';
+const CACHE_NOME = 'areeiro-pial-v2';
 const ARQUIVOS_CASCA = [
   './index.html',
   './manifest.json',
